@@ -1,0 +1,15 @@
+[package]
+name = "utils"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dotenvy = "0.15"
+once_cell = "1.19"
+soup = "0.5.1"
+reqwest = { version = "0.11", features = ["json", "default-tls", "stream", "blocking", "multipart"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+regex = "1.11.1"
+base64 = "0.22"
+url = "2"
